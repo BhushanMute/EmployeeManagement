@@ -361,3 +361,20 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# ===============================
+# 🔐 Ignore Secret Configuration Files
+# ===============================
+
+# ASP.NET Core config files (contain secrets)
+appsettings.json
+appsettings.Development.json
+appsettings.Production.json
+
+# Environment files
+.env
+.env.*
+
+# Secret folders
+secrets.json
+UserSecrets/
